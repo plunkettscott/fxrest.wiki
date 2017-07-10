@@ -1,6 +1,6 @@
 
 # FXRest v1.0.0
-Welcome to FXRest. FXRest is a REST/Model Client for FiveM FXServer. FXRest is maintained by Scott, and will gladly accept pull requests for bug fixed, new features, etc. It is preferred that you follow the Installation guide directly to avoid a broken FXRest library.
+Welcome to FXRest. FXRest is a REST/Model Client for FiveM FXServer. FXRest is maintained by Scott and will gladly accept pull requests for bug fixes, new features, etc. It is preferred that you follow the Installation guide directly to avoid a broken FXRest library.
 
 If you run into any issues or have questions please contact me directly through the [FiveM forums](https://forum.fivem.net/u/Scott) or the FiveM Discord.
 
